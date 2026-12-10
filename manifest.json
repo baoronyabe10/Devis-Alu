@@ -1,6 +1,7 @@
 {
   "name": "DEVIS Alu",
   "short_name": "DEVIS Alu",
+  "description": "Devis Aluminium - Calcul de devis",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -19,7 +20,5 @@
       "type": "image/png",
       "purpose": "any maskable"
     }
-  ]
-} }
   ]
 }
